@@ -1,6 +1,4 @@
-Welcome to the S4-FitnessTracker-HealthKit wiki!
-
-# Welcome to the S4-FitnessTracker-CoreMotion research!
+# Welcome to the S4-FitnessTracker-HealthKit wiki!
 
 ## Why am I working on this project?
 For more school education I choose as specialisation the "Smart mobile" route. We need to make this semester one individual project per 4 weeks so one Android, one IOS and one PWA / hybrid app. To determine a project case when spun a wheel with numbers on it and the number was a project we needed to make.
