@@ -178,11 +178,15 @@ Text("\(stepsThisMorning, specifier: "%.0f")").padding()
 * Needs to be able to count steps in background
 
 ## Result
+After creating some function that query the pedometer data from different times, I added the data to a simple list view to make it a little bit nicer. The result of this is as following.
 
+<img src="https://user-images.githubusercontent.com/43666923/225860297-fca00034-e50d-47b0-8ec7-1b0f0683ed9d.jpeg" width="200" height="400">
+
+In this result I also made it so that the list is refreshable so you can drag from the top to get new data from the pedometer.
 
 ## Conclusion
 In conclusion, I set out to develop an iOS app that tracks the step count of a user with the combined steps from the iPhone and the Apple watch. I found that the HealthKit framework from Apple provides access to the things we need, so it can be used to count steps. I provided a detailed guide on how to use Health Kit to count steps. Ultimately, I was able to create an app that displays step count data in a list view.
 
 ## Advice
-
+HealthKit is nice to use when you want to count steps using the apple watch and the iPhone combined. When you do not want to count the steps from the apple watch I recommend just using Core Motion as it is more easy to understand that HealthKit. When you want to have a fully functional fitness app I recommend to use Health Kit as it is easier to implement more then just the step count.
 
